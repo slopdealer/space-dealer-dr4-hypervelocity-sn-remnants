@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this catalog or verification bundle, please cite it as below."
+title: "The Gaia DR4 -59 uas Parallax Zero-Point Hypervelocity Trap, Complete 66-Month Re-Measurement of All 20 Milky Way Supernova Survivors, 45/45 White-Dwarf Eddington Collapse, and Two Unbound Blue Candidates"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+url: "https://slopdealer.com/research/papers/as-018/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-hypervelocity-sn-remnants"
+license: MIT
