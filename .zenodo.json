@@ -1,0 +1,27 @@
+{
+  "title": "The Gaia DR4 -59 uas Parallax Zero-Point Hypervelocity Trap, Complete 66-Month Re-Measurement of All 20 Milky Way Supernova Survivors, 45/45 White-Dwarf Eddington Collapse, and Two Unbound Blue Candidates (AS-018)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-018 (Slop Dealer Research Institute, Perth, WA, Australia). Gaia Data Release 4 extends the astrometric baseline from 34 to 66 months, sharpening faint-star parallax precision by roughly 1.5x and transforming the Milky Way census of unbound thermonuclear supernova survivors (D6 dynamically driven double-degenerate double-detonation companions, LP 40-365 Type Iax partial-burning remnants, and US 708-like runaway helium donors). At the same time, Gaia DR4 introduces a critical new systematic trap: because the DR4 Astrometric Global Iterative Solution omitted the spin-related basic-angle term, its global parallax zero point deepened to roughly -46 to -60 uas (nearly three times larger in amplitude than Gaia DR3's -17 uas). Auditing quasars, bright halo giants, all 20 published Milky Way supernova survivors, all 92 candidates from the June 2026 systematic survey of El-Badry et al. (2026), and a zero-truncation all-sky pm >= 50 mas/yr DR4 census delivers four sharp empirical results. 1. The Gaia DR4 -59.4 uas parallax zero-point hypervelocity trap (297/297 fake unbound giants): Across 9,996 clean high-purity Gaia DR4 quasars (G = 16.0 to 19.5), raw median parallax is -49.38 uas, canceling to +1.74 uas when ESA's per-source tentativeparallaxbias (median -50.11 uas, Lindegren et al. 2026) is subtracted. On bright distant giants (G = 12 to 16), tentativeparallaxbias reaches a median of -59.36 uas (IQR -61.42 to -57.09 uas). Querying Gaia DR4 with raw parallax produces 297 clean (RUWE < 1.35, plx/err >= 4, median 7.42 sigma, up to. Full interactive paper and figures: https://slopdealer.com/research/papers/as-018/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "hypervelocity stars",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-018/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
