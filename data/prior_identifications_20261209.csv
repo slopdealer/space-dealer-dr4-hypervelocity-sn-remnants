@@ -1,0 +1,4 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+4187869370201203840,HVS-sdOB DR4 203840,DENIS J192847.4-112620,hot subdwarf candidate,2,0.63,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as DENIS J192847.4-112620 (hot subdwarf candidate, 2 references).",,
+2745639242188524416,Runaway-WD DR4 524416,GALEX J000532.0+065524,white dwarf candidate,2,1.56,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as GALEX J000532.0+065524 (white dwarf candidate, 2 references).",,
+4701640917282015104,HVS-Blue DR4 015104,Gaia DR3 4701640917282015104,white dwarf candidate,1,1.39,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as Gaia DR3 4701640917282015104 (white dwarf candidate, 1 reference).",,
