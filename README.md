@@ -6,6 +6,8 @@
 
 > **Literature update (9 December 2026).** Prior designations are credited for 3 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Key Findings
 
 1. **Direct QSO Validation and Exposure of the Gaia DR4 `-59.4 uas` Parallax Zero-Point Hypervelocity Trap:** Across `9,996` clean high-purity Gaia DR4 quasars (`G = 16.0` to `19.5`), raw median parallax is `-49.38 uas`, canceling to `+1.74 uas` upon subtracting ESA's per-source `tentative_parallax_bias` (median `-50.11 uas`, Lindegren et al. 2026). On bright distant giants (`G = 12` to `16`), `tentative_parallax_bias` reaches a median of `-59.36 uas`. Omitting it produces `297` clean (`RUWE < 1.35`, `plx/err >= 4`, up to `44.9 sigma`) apparent unbound stars (`v_gc,min,1s >= 550 km/s`), of which **`297/297` (`100.0%`)** collapse below `550 km/s` once `tentative_parallax_bias` is subtracted (while `3/3` known supernova survivors in the same sample survive). Among `192` stars with Gaia DR4 RVS radial velocities, `192/192` exceed `550 km/s` raw (median `686.2 km/s`), whereas `189/192` (`98.4%`) collapse below `550 km/s` after bias correction (median `424.2 km/s`, `96.4%` retrograde halo giants).
@@ -30,3 +32,13 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4187869370201203840` | HVS-sdOB DR4 203840 | DENIS J192847.4-112620 | hot subdwarf candidate | 2 | Status unchanged. |
 | `2745639242188524416` | Runaway-WD DR4 524416 | GALEX J000532.0+065524 | white dwarf candidate | 2 | Status unchanged. |
 | `4701640917282015104` | HVS-Blue DR4 015104 | Gaia DR3 4701640917282015104 | white dwarf candidate | 1 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `5808675437975384320` | Runaway-WD DR4 384320 | Gaia DR3 5808675437975384320 | SIMBAD | white dwarf candidate; 3 references | 0.01 |
