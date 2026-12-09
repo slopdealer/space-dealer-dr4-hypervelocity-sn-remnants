@@ -1,7 +1,7 @@
 {
   "title": "The Gaia DR4 parallax zero point and high-velocity stars: re-measured supernova survivors, faint white-dwarf parallax shifts, and two unconfirmed blue candidates (AS-018)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-018 (Slop Dealer Research Institute, Perth, WA, Australia). Gaia Data Release 4 extends the astrometric baseline from 34 to 66 months, sharpening faint-star parallax precision by roughly 1.5x and transforming the Milky Way census of unbound thermonuclear supernova survivors (D6 dynamically driven double-degenerate double-detonation companions, LP 40-365 Type Iax partial-burning remnants, and US 708-like runaway helium donors). At the same time, Gaia DR4 introduces a critical new systematic trap: because the DR4 Astrometric Global Iterative Solution omitted the spin-related basic-angle term, its global parallax zero point deepened to roughly -46 to -60 uas (nearly three times larger in amplitude than Gaia DR3's -17 uas). Auditing quasars, bright halo giants, all 20 published Milky Way supernova survivors, all 92 candidates from the June 2026 systematic survey of El-Badry et al. (2026), and a zero-truncation all-sky pm >= 50 mas/yr DR4 census delivers four sharp empirical results. 1. The Gaia DR4 -59.4 uas parallax zero-point hypervelocity trap (297/297 fake unbound giants): Across 9,996 clean high-purity Gaia DR4 quasars (G = 16.0 to 19.5), raw median parallax is -49.38 uas, canceling to +1.74 uas when ESA's per-source tentativeparallaxbias (median -50.11 uas, Lindegren et al. 2026) is subtracted. On bright distant giants (G = 12 to 16), tentativeparallaxbias reaches a median of -59.36 uas (IQR -61.42 to -57.09 uas). Querying Gaia DR4 with raw parallax produces 297 clean (RUWE < 1.35, plx/err >= 4, median 7.42 sigma, up to. Full interactive paper and figures: https://slopdealer.com/research/papers/as-018/",
+  "description": "Subtracting Gaia DR4's per-source parallax bias brings 9,996 quasars to a median parallax of +1.7 microarcseconds and, as standard zero-point practice predicts, removes the apparent unbound status of 297 bright distant giants whose parallaxes were only about twice the correction. Re-measuring the 20 published Milky Way supernova survivors tightens parallax errors by a median factor of 1.5 and puts D6-3 at about 2,900 (+660/-470) km/s, among the fastest known stars, while the three D6 stars found in June 2026 have DR4 parallaxes consistent with zero, so DR4 adds no distance for them. All 45 white dwarfs that El-Badry et al. (2026) rejected as hypervelocity candidates move to larger parallaxes in DR4, the shift expected for stars chosen for tiny parallaxes. A proper-motion search adds two faint blue high-velocity candidates whose speeds depend on the assumed distance, and the hot subdwarf DENIS J192847.4-112620 at about 900 km/s, whose radial-velocity source needs rechecking. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-018/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -23,5 +23,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
